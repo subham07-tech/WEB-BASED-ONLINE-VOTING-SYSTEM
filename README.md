@@ -35,7 +35,7 @@ Web-based voting system built with PHP and MySQL.
 
 ### Admin Account
 
-- Username: harie
+- Username: subham_gouda_07
 - Password: dummy_password
 
 ## Troubleshooting
