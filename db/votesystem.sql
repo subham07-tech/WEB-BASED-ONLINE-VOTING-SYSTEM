@@ -42,7 +42,7 @@ CREATE TABLE `admin` (
 --
 
 INSERT INTO `admin` (`id`, `username`, `password`, `firstname`, `lastname`, `photo`, `created_on`) VALUES
-(1, 'harie', '$2y$10$cw6KTR.XxD56r5duTXSTE.NH8uQF6WXlDc3IMPdKe9Se7nIaJEWIy', 'Hariharan', 'Elancheliyan', 'profile.jpg', '2018-04-02');
+(1, 'subham_gouda_07', '$2y$10$cw6KTR.XxD56r5duTXSTE.NH8uQF6WXlDc3IMPdKe9Se7nIaJEWIy', 'Subham', 'Gouda', 'profile.jpg', '2026-04-01');
 
 -- --------------------------------------------------------
 
